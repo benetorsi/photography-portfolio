@@ -1,20 +1,19 @@
 // Homepage slideshow
-// Edit this list to change the 6 photographs that cycle automatically on load.
+// Edit this list to change the photographs that cycle automatically on load.
 window.HOMEPAGE_PHOTOS = [
-  { src: 'assets/photos/homepage/000.jpg', alt: 'Analog photograph 1', caption: '' },
-  { src: 'assets/photos/homepage/001.jpg', alt: 'Analog photograph 2', caption: '' },
-  { src: 'assets/photos/homepage/002.jpg', alt: 'Analog photograph 3', caption: '' },
-  { src: 'assets/photos/homepage/003.jpg', alt: 'Analog photograph 4', caption: '' },
-  { src: 'assets/photos/homepage/004.jpg', alt: 'Analog photograph 5', caption: '' },
-  { src: 'assets/photos/homepage/005.jpg', alt: 'Analog photograph 6', caption: '' }
+  { src: 'assets/photos/homepage/004.jpg', alt: 'Analog photograph 1', caption: '' },
+  { src: 'assets/photos/homepage/005.jpg', alt: 'Analog photograph 2', caption: '' },
+  { src: 'assets/photos/homepage/006.jpg', alt: 'Analog photograph 3', caption: '' },
+  { src: 'assets/photos/homepage/007.jpg', alt: 'Analog photograph 4', caption: '' }
 ];
 
 // Albums
 // Each album renders as a scrollable list of photos, with a short text block next
-// to each photograph.
+// to each photograph. Add `dark: true` to an album to show it on a black background.
 window.ALBUMS = [
   {
     name: 'montjuïc',
+    dark: true,
     description: '',
     photos: [
       { src: 'assets/photos/montjuïc/image00010.jpeg', alt: 'Montjuïc 1', text: '' },

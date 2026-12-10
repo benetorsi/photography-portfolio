@@ -10,7 +10,7 @@ Open `index.html` in your browser. Or, from the project folder, run `python3 -m 
 
 1. Copy new JPG, PNG, or WebP files into `assets/photos/` (homepage slideshow images go in `assets/photos/homepage/`).
 2. Open `photos.js` and edit:
-   - `window.HOMEPAGE_PHOTOS` (the 6 images that autoplay on the homepage)
+   - `window.HOMEPAGE_PHOTOS` (the images that autoplay on the homepage, in order)
    - `window.ALBUMS` (the album list on the left and its scrollable photo sets)
 3. Change `alt` to describe each image, and optionally add `caption` (homepage) or `text` (album side text).
 4. Commit and push your changes to GitHub.
