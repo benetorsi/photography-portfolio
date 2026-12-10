@@ -8,7 +8,7 @@ Open `index.html` in your browser. Or, from the project folder, run `python3 -m 
 
 ## Change your photographs
 
-1. Copy new JPG, PNG, or WebP files into `assets/photos/`.
+1. Copy new JPG, PNG, or WebP files into `assets/photos/` (homepage slideshow images go in `assets/photos/homepage/`).
 2. Open `photos.js` and edit:
    - `window.HOMEPAGE_PHOTOS` (the 6 images that autoplay on the homepage)
    - `window.ALBUMS` (the album list on the left and its scrollable photo sets)
