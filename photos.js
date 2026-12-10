@@ -27,16 +27,16 @@ window.ALBUMS = [
     ]
   },
   {
-    name: 'before our separate ways',
+    name: 'never happy together',
     description: '',
     photos: [
-      { src: 'assets/photos/separate/image00001.jpeg', alt: 'Before our separate ways 1', text: '' },
-      { src: 'assets/photos/separate/image00006.jpeg', alt: 'Before our separate ways 2', text: '' },
-      { src: 'assets/photos/separate/image00012.jpeg', alt: 'Before our separate ways 3', text: '' },
-      { src: 'assets/photos/separate/image00018.jpeg', alt: 'Before our separate ways 4', text: '' },
-      { src: 'assets/photos/separate/image00020.jpeg', alt: 'Before our separate ways 5', text: '' },
-      { src: 'assets/photos/separate/image00024.jpeg', alt: 'Before our separate ways 6', text: '' },
-      { src: 'assets/photos/separate/image00025.jpeg', alt: 'Before our separate ways 7', text: '' }
+      { src: 'assets/photos/separate/image00001.jpeg', alt: 'Never happy together 1', text: '' },
+      { src: 'assets/photos/separate/image00006.jpeg', alt: 'Never happy together 2', text: '' },
+      { src: 'assets/photos/separate/image00012.jpeg', alt: 'Never happy together 3', text: '' },
+      { src: 'assets/photos/separate/image00018.jpeg', alt: 'Never happy together 4', text: '' },
+      { src: 'assets/photos/separate/image00020.jpeg', alt: 'Never happy together 5', text: '' },
+      { src: 'assets/photos/separate/image00024.jpeg', alt: 'Never happy together 6', text: '' },
+      { src: 'assets/photos/separate/image00025.jpeg', alt: 'Never happy together 7', text: '' }
     ]
   }
 ];
