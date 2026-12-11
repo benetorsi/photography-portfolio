@@ -48,15 +48,8 @@
     }, autoplayIntervalMs);
   }
 
-  function syncTheme() {
-    const album = selectedAlbum !== null ? albums[selectedAlbum] : null;
-    const isDark = !gallery.hidden && Boolean(album && album.dark);
-    document.body.classList.toggle('theme-dark', isDark);
-  }
-
   function showHomepageStage() {
     selectedAlbum = null;
-    syncTheme();
     if (homepageStage) homepageStage.hidden = false;
     if (albumView) albumView.hidden = true;
     syncActiveSidebarButton();
@@ -68,7 +61,7 @@
     if (!album) return;
 
     selectedAlbum = albumIndex;
-    syncTheme();
+    if (albumView) albumView.classList.toggle('framed', Boolean(album.frame));
     stopAutoplay();
     if (homepageStage) homepageStage.hidden = true;
     if (albumView) albumView.hidden = false;
@@ -195,7 +188,6 @@
     const isAbout = window.location.hash === '#about';
     gallery.hidden = isAbout;
     about.hidden = !isAbout;
-    syncTheme();
     document.querySelectorAll('[data-nav]').forEach(link => {
       if (link.dataset.nav === (isAbout ? 'about' : 'gallery')) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');

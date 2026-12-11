@@ -185,6 +185,7 @@ a:focus-visible {
   max-width: 420px;
   line-height: 1.55;
   color: #252520;
+  white-space: pre-line;
 }
 
 .album-items {
@@ -241,32 +242,8 @@ a:focus-visible {
   }
 }
 
-/* Dark albums (set `dark: true` on an album in photos.js) */
-body.theme-dark {
-  --background: #000000;
-  --foreground: #f2f2ee;
-}
-
-body.theme-dark .album-list button,
-body.theme-dark .album-description,
-body.theme-dark .album-item-text {
-  color: #f2f2ee;
-}
-
-body.theme-dark .album-title,
-body.theme-dark .site-footer {
-  color: #9a9990;
-}
-
-body.theme-dark .album-list button:hover {
-  color: #6f8cff;
-}
-
-body.theme-dark .album-list button.active,
-body.theme-dark nav a[aria-current="page"] {
-  color: #111111;
-}
-
-body.theme-dark a {
-  color: #6f8cff;
+/* Framed albums (set `frame: true` on an album in photos.js) */
+.album-view.framed .album-item-image img {
+  box-sizing: border-box;
+  border: 2mm solid #000000;
 }

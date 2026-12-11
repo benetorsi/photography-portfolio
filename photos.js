@@ -9,12 +9,13 @@ window.HOMEPAGE_PHOTOS = [
 
 // Albums
 // Each album renders as a scrollable list of photos, with a short text block next
-// to each photograph. Add `dark: true` to an album to show it on a black background.
+// to each photograph. Add `frame: true` to an album to give its photos a thin black frame.
+// Use \n in a description to start a new line.
 window.ALBUMS = [
   {
     name: 'montjuïc',
-    dark: true,
-    description: '',
+    frame: true,
+    description: 'I followed you here. This was your city and you came to this park to think.\nYou showed me around the garden of your thoughts. Many of them were regrets. No wonder there were so many cacti.',
     photos: [
       { src: 'assets/photos/montjuïc/image00010.jpeg', alt: 'Montjuïc 1', text: '' },
       { src: 'assets/photos/montjuïc/image00011.jpeg', alt: 'Montjuïc 2', text: '' },
@@ -28,7 +29,7 @@ window.ALBUMS = [
   },
   {
     name: 'never happy together',
-    description: '',
+    description: 'We HAD to play it cool. We linked arms and stood with serious faces, scaring all the sticky feelings away. In the backyard our love like ivy in the winter.\nSlowly, one-by-one, we let go of each other. You were the first to move onto something better.\nOnly in our minds we watched you go.',
     photos: [
       { src: 'assets/photos/separate/image00001.jpeg', alt: 'Never happy together 1', text: '' },
       { src: 'assets/photos/separate/image00006.jpeg', alt: 'Never happy together 2', text: '' },
