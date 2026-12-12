@@ -39,6 +39,18 @@ window.ALBUMS = [
       { src: 'assets/photos/separate/image00024.jpeg', alt: 'Never happy together 6', text: '' },
       { src: 'assets/photos/separate/image00025.jpeg', alt: 'Never happy together 7', text: '' }
     ]
+  },
+  {
+    name: 'antílipsi',
+    description: "You and I met here to escape the winter in our cities. I had a bad haircut and I was trying hard not to think about it. Luckily I dropped and broke a glass at the cute cafe so that embarrassment took over.\nIsn't the constant worry of how one is perceived a form of presence? Maybe even a way of caring for others?\nWe stood in front of the mirror at the shitty b&b and I resisted the urge to look away.",
+    photos: [
+      { src: 'assets/photos/antílipsi/000229640005.jpg', alt: 'Antílipsi 1', text: '' },
+      { src: 'assets/photos/antílipsi/000229640009.jpg', alt: 'Antílipsi 2', text: '' },
+      { src: 'assets/photos/antílipsi/000229640011.jpg', alt: 'Antílipsi 3', text: '' },
+      { src: 'assets/photos/antílipsi/000229640013.jpg', alt: 'Antílipsi 4', text: '' },
+      { src: 'assets/photos/antílipsi/000229640017.jpg', alt: 'Antílipsi 5', text: '' },
+      { src: 'assets/photos/antílipsi/000229640019.jpg', alt: 'Antílipsi 6', text: '' }
+    ]
   }
 ];
 
