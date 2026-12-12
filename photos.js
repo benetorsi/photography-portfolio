@@ -42,7 +42,7 @@ window.ALBUMS = [
   },
   {
     name: 'antílipsi',
-    description: "You and I met here to escape the winter in our cities. I had a bad haircut and I was trying hard not to think about it. Luckily I dropped and broke a glass at the cute cafe so that embarrassment took over.\nIsn't the constant worry of how one is perceived a form of presence? Maybe even a way of caring for others?\nWe stood in front of the mirror at the shitty b&b and I resisted the urge to look away.",
+    description: "You and I met here to escape the winter in our cities. I had a bad haircut and I was trying hard not to think about it. Luckily I dropped and broke a glass at the cute cafe so that embarrassment took over.\nIsn't the constant worry of how one is perceived just another form of presence? Maybe even a way of caring for others?\nWe stood in front of the mirror at the shitty b&b and I resisted the urge to look away.",
     photos: [
       { src: 'assets/photos/antílipsi/000229640005.jpg', alt: 'Antílipsi 1', text: '' },
       { src: 'assets/photos/antílipsi/000229640009.jpg', alt: 'Antílipsi 2', text: '' },

@@ -216,7 +216,7 @@ a:focus-visible {
   display: block;
   max-width: 100%;
   /* Fit inside the screen, leaving room for the sticky top bar. */
-  max-height: calc(100svh - 120px);
+  max-height: calc(100svh - 60px);
   width: auto;
   height: auto;
 }
