@@ -29,7 +29,7 @@ window.ALBUMS = [
   },
   {
     name: 'never happy together',
-    description: 'We HAD to play it cool. We all linked arms and stood with serious faces, scaring all the sticky feelings away. In the backyard our love like ivy in the winter.\nSlowly, one-by-one, we let go of each other. You were the first to move onto something better.\nOnly in our minds we watched you go.',
+    description: 'We HAD to play it cool. We all linked arms and stood with serious faces, scaring all the sticky feelings away. In the backyard our love like ivy in the winter.\nSlowly, one-by-one, we let go of each other. You were the first to move onto something better.\nOnly in our minds we watched you leave.',
     photos: [
       { src: 'assets/photos/separate/image00001.jpeg', alt: 'Never happy together 1', text: '' },
       { src: 'assets/photos/separate/image00006.jpeg', alt: 'Never happy together 2', text: '' },
